@@ -2,6 +2,7 @@
 title: "Bipartite Graph Pre-training for Unsupervised Extractive Summarization with Graph Convolutional Auto-Encoders"
 collection: publications
 category: conferences
+topics: [nlp]
 permalink: /publication/BIGAE
 date: 2023-11-01
 venue: "EMNLP"

@@ -2,6 +2,7 @@
 title: "HiGIL: Hierarchical Graph Inference Learning for Fact Checking"
 collection: publications
 category: conferences
+topics: [reasoning, nlp]
 permalink: /publication/HIGIL
 date: 2022-01-01
 venue: "ICDM"

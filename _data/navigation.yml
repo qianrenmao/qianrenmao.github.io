@@ -9,10 +9,13 @@
 
 main:
   - title: "Publications"
-    url: /publications/
+    url: /#publications
 
   - title: "Group"
-    url: /teaching/    
+    url: /#group
+
+  - title: "Professional Service"
+    url: /#professional-service
     
   # - title: "Portfolio"
   #   url: /portfolio/

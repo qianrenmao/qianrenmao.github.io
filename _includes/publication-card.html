@@ -20,10 +20,11 @@
 {% assign ccf_items = ccf_raw | split: ',' %}
 {% assign author_items = pub_authors | split: ',' %}
 {% assign author_count = author_items | size %}
+{% assign highlight_level = post.highlight_level | default: 0 %}
 
-<div class="pub-card">
+<div class="pub-card" data-publication-topics="{{ post.topics | join: ' ' | escape }}"{% if highlight_level > 0 %} data-publication-highlight{% endif %}>
   <div class="pub-side">
-    <div class="pub-badge">{{ badge_text }}</div>
+    <div class="pub-badge{% if post.badge_preserve_case %} pub-badge--preserve-case{% endif %}">{{ badge_text }}</div>
     <div class="pub-teaser-wrap">
       {% capture pub_teaser_src %}{% if pub_teaser contains "://" %}{{ pub_teaser }}{% else %}{{ pub_teaser | prepend: "/images/" | prepend: base_path }}{% endif %}{% endcapture %}
       <a class="pub-teaser-link" href="#{{ pub_lightbox_id }}" aria-label="Open full publication image">
@@ -41,6 +42,16 @@
 
   <div class="pub-main">
     <h3 class="pub-title">
+      {% if highlight_level > 0 %}
+        <span class="pub-highlight" role="img" aria-label="Highlight, level {{ highlight_level }}">
+          {%- for flame in (1..highlight_level) -%}
+            <svg class="pub-highlight__flame" viewBox="0 0 16 20" aria-hidden="true" focusable="false">
+              <path fill="#e85a2a" d="M8.7 0.8c.3 3 1.5 4.8 3.4 6.8.3-.8.5-1.7.5-2.6 2 2.2 3.1 4.7 3.1 7.3 0 4.2-3.2 7-7.7 7S.3 16.5.3 12.4c0-2.5 1.2-4.9 3.3-6.8-.1 1.6.3 2.8 1 3.6.8-2.9 2.4-5.7 4.1-8.4Z"/>
+              <path fill="#ffca60" d="M8.1 10.8c.4 1.5 1.2 2.4 2 3.3.2-.4.3-.9.3-1.3 1 1 1.5 1.9 1.5 3 0 2-1.7 3.5-3.9 3.5S4.1 17.8 4.1 16c0-1.4.7-2.7 1.8-3.7 0 .7.2 1.2.5 1.6.4-1.2 1-2.3 1.7-3.1Z"/>
+            </svg>
+          {%- endfor -%}
+        </span>
+      {% endif %}
       {{ pub_title }}
       {% if ccf_raw != "" %}
         <span class="pub-ccf-badges" aria-label="CCF rank badges">

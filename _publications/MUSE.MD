@@ -2,6 +2,7 @@
 title: "Lightweight Contenders: Navigating Semi-Supervised Text Mining through Peer Collaboration and Self Transcendence"
 collection: publications
 category: conferences
+topics: [nlp]
 permalink: /publication/MUSE
 date: 2025-01-01
 venue: "NAACL"

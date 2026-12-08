@@ -3,6 +3,8 @@
 {% if page.author and site.data.authors[page.author] %}
   {% assign author = site.data.authors[page.author] %}{% else %}{% assign author = site.author %}
 {% endif %}
+{% assign author_record = site.data.authors[author.name] %}
+{% assign alphaxiv_url = author.alphaxiv | default: author_record.alphaxiv %}
 {% assign author_name_parts = author.name | split: ' ' %}
 {% assign author_name_first_count = author_name_parts.size | minus: 1 %}
 {% assign author_name_first_parts = author_name_parts | slice: 0, author_name_first_count %}
@@ -56,6 +58,9 @@
       {% endif %}      
       {% if author.googlescholar %}
         <li><a href="{{ author.googlescholar }}"><img class="icon-logo icon-pad-right" src="https://cdn.simpleicons.org/googlescholar" alt="" aria-hidden="true">Google Scholar</a></li>
+      {% endif %}
+      {% if alphaxiv_url %}
+        <li><a href="{{ alphaxiv_url }}"><img class="icon-logo icon-pad-right" src="{{ '/images/alphaxiv.svg' | prepend: base_path }}" alt="" aria-hidden="true">alphaXiv</a></li>
       {% endif %}
       {% if author.inspire-hep %}
         <li><a href="{{ author.inspire-hep }}"><i class="fa-solid fa-fw fa-atom icon-pad-right" aria-hidden="true"></i>INSPIRE-HEP</a></li>

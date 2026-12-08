@@ -2,6 +2,8 @@
 title: "Neural-Hidden-CRF: A Robust Weakly-Supervised Sequence Labeler"
 collection: publications
 category: conferences
+topics: [nlp]
+highlight_level: 1
 permalink: /publication/NHC
 date: 2023-01-01
 venue: "KDD"

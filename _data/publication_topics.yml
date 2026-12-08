@@ -1,0 +1,12 @@
+- id: reasoning
+  label: LLM/Agent Reasoning
+- id: data-agents
+  label: Data Agents
+- id: rag
+  label: RAG
+- id: mas
+  label: MAS
+- id: distillation
+  label: LLM Distillation
+- id: nlp
+  label: NLP & Text Mining

@@ -1,82 +1,112 @@
 - date: "2026"
-  content: 'Our collaborative paper on knowledge editing with <a href="https://personal.ntu.edu.sg/KwokYan.Lam/">Kwok-Yan Lam</a>, Full Professor at NTU, was accepted to EMNLP 2026.'
+  content: 'Follow our new WeChat account <strong>DataFlowAILab</strong> for AI paper explainers, open-source tools, and engineering notes.'
 
 - date: "2026"
-  content: 'I was selected to serve as the first member of the Chinese Cyber Security Society (<a href="https://ccss.org.cn/">CCSS</a>) for the 2026-2031 term.'
+  content: '<a class="news-venue" href="https://github.com/LiteSSLHub/CARD">CARD</a> for cognition-aligned reasoning distillation was accepted to <strong>NeurIPS 2026</strong>!'
 
 - date: "2026"
-  content: 'Our survey "A Survey on LLM Ensemble" was accepted by IJCAI 2026.'
-  links:
-    - text: "Project"
-      url: "https://junchenzhi.github.io/LLM-Ensemble/"
-    - text: "Github"
-      url: "https://github.com/junchenzhi/Awesome-LLM-Ensemble"
-    - text: "Paper"
-      url: "https://arxiv.org/abs/2502.18036"
+  content: '<a class="news-venue" href="https://arxiv.org/abs/2504.19101">FedE4RAG</a>, our federated RAG work with <a href="https://arxiv.org/search/cs?searchtype=author&amp;query=Yu,+P+S">Philip S. Yu</a>, was accepted to <strong>TPAMI</strong>!'
+
+- date: "2026-10"
+  content: '<strong>STI-OPD</strong>, joint work with <a href="https://research.monash.edu/en/persons/reza-haffari/">Gholamreza Haffari</a> (Monash University), is available as a <a class="news-venue" href="https://arxiv.org/pdf/2610.10878">preprint</a>.'
+
+- date: "2026-09"
+  content: '<strong>Proof-R1</strong> for formally verified logical reasoning is available as a <a class="news-venue" href="https://arxiv.org/pdf/2609.37203">preprint</a> (<a class="news-venue" href="https://dblp.org/pid/234/5350.html">DBLP</a>).'
+
+- date: "2026-09"
+  content: 'Our <strong>autonomous driving safety benchmark</strong> appeared in <a class="news-venue" href="https://dblp.uni-trier.de/rec/journals/tip/LiLWGCLGYPMW26.html">IEEE TIP</a>.'
+
+- date: "2026-08"
+  content: '<strong>Selective knowledge edit reversal</strong> with <a href="https://personal.ntu.edu.sg/KwokYan.Lam/">Kwok-Yan Lam</a> accepted to <a class="news-venue" href="https://aclanthology.org/2026.findings-emnlp.1970/">EMNLP 2026 Findings</a>!'
+
+- date: "2026-08"
+  content: '<strong>RiskWorld</strong> for driving risk identification is available as a <a class="news-venue" href="https://arxiv.org/abs/2608.21414">preprint</a>.'
+
+- date: "2026-07"
+  content: '<strong>H3D</strong> for document deduplication is available as a <a class="news-venue" href="https://arxiv.org/abs/2607.08382">preprint</a>.'
+
+- date: "2026-04"
+  content: 'Our <a class="news-venue" href="https://github.com/junchenzhi/Awesome-LLM-Ensemble">LLM ensemble survey</a> (<a class="news-venue" href="https://arxiv.org/abs/2502.18036">preprint</a>) was accepted to <a class="news-venue" href="https://ijcai.org/proceedings/2026/867">IJCAI 2026</a>!'
+
+- date: "2026-04"
+  content: '<a class="news-venue" href="https://aclanthology.org/2026.findings-acl.1856/">Enhancing Multilingual Reasoning via Steerable Model Merging</a> was accepted to <strong>ACL 2026 Findings</strong>!'
+
+- date: "2026-02"
+  content: '<a class="news-venue" href="https://github.com/LiteSSLHub/NanoNet">NanoNet</a> for label-scarce text mining is available as a <a class="news-venue" href="https://arxiv.org/abs/2602.06093">preprint</a>.'
+
+- date: "2026"
+  content: '<a class="news-venue" href="https://github.com/DocAILab/XRAG">XRAG</a>, our RAG evaluation benchmark, was accepted to <a class="news-venue" href="https://ieeexplore.ieee.org/document/11629265/">ICDE 2026</a>!'
+
+- date: "2026"
+  content: 'Selected for the inaugural <a class="news-venue" href="https://ccss.org.cn/">CCSS</a> cohort (2026–2031).'
+
+- date: "2025-12"
+  content: '<a class="news-venue" href="https://github.com/zeyuji/LLM-PeerReview">LLM Peer Review</a> ensembles model outputs (<a class="news-venue" href="https://zeyuji.github.io/LLM-PeerReview/">project</a>, <a class="news-venue" href="https://arxiv.org/abs/2512.23213">preprint</a>).'
+
+- date: "2025-12"
+  content: 'Our <a class="news-venue" href="https://junchenzhi.github.io/LLM-Ensemble/">LLM ensemble survey</a> reached 50+ citations and 180+ GitHub stars.'
+
+- date: "2025-04"
+  content: '<strong>Private federated embeddings</strong> for localized RAG are described in our <a class="news-venue" href="https://arxiv.org/abs/2504.19101">preprint</a>.'
+
+- date: "2025-01"
+  content: '<a class="news-venue" href="https://github.com/LiteSSLHub/PSNET">PS-NET</a> for lightweight text mining was accepted to <a class="news-venue" href="https://aclanthology.org/2025.findings-naacl.309/">NAACL 2025 Findings</a>!'
 
 - date: "2025"
-  content: 'A new arXiv preprint, "Scoring, Reasoning, and Selecting the Best! Ensembling Large Language Models via a Peer-Review Process," introduced an unsupervised method to ensemble multiple LLM outputs.'
-  links:
-    - text: "Project"
-      url: "https://zeyuji.github.io/LLM-PeerReview/"
-    - text: "Github"
-      url: "https://github.com/zeyuji/LLM-PeerReview"
-    - text: "Paper"
-      url: "https://arxiv.org/abs/2512.23213"
+  content: '<strong>Multimodal hypergraph attention</strong> for relation extraction was accepted to <a class="news-venue" href="https://ijcai.org/proceedings/2025/907">IJCAI 2025</a>!'
 
 - date: "2025"
-  content: 'Our survey "A Survey on LLM Ensemble" gained 50+ citations and 180+ GitHub stars by late Dec. 2025.'
-  links:
-    - text: "Project"
-      url: "https://junchenzhi.github.io/LLM-Ensemble/"
-    - text: "Github"
-      url: "https://github.com/junchenzhi/Awesome-LLM-Ensemble"
-    - text: "Paper"
-      url: "https://arxiv.org/abs/2502.18036"
+  content: 'Our work on <strong>federated neural graph databases</strong> appeared in <a class="news-venue" href="https://dblp.uni-trier.de/rec/journals/tmlr/HuJLWBMSFL25.html">TMLR</a>.'
 
-- date: "2025"
-  content: "XRAG was accepted to ICDE 2026. (CCF-A)"
-  links:
-    - text: "Github"
-      url: "https://github.com/DocAILab/XRAG"
-    - text: "Paper"
-      url: "https://arxiv.org/abs/2412.15529"
+- date: "2024-12"
+  content: 'We released <a class="news-venue" href="https://github.com/DocAILab/XRAG">XRAG</a>, a modular RAG evaluation benchmark, as a <a class="news-venue" href="https://arxiv.org/abs/2412.15529">preprint</a>.'
 
-- date: "2025"
-  content: 'We released a pioneering modular RAG evaluation benchmark, XRAG: eXamining the Core - Benchmarking Foundational Component Modules in Advanced Retrieval-Augmented Generation.'
-  links:
-    - text: "Project"
-      url: "https://github.com/DocAILab/XRAG"
+- date: "2024-05"
+  content: '<a class="news-venue" href="https://github.com/jnanliu/KnowFormer">KnowFormer</a> for knowledge graph reasoning was accepted to <a class="news-venue" href="https://proceedings.mlr.press/v235/liu24au.html">ICML 2024</a>!'
 
-- date: "2024"
-  content: "Our work on knowledge graph reasoning, KnowFormer, was accepted to ICML 2024. (CCF-A)"
-  links:
-    - text: "Github"
-      url: "https://github.com/jnanliu/KnowFormer"
-    - text: "Paper"
-      url: "https://openreview.net/forum?id=EncFNR3hxM"
+- date: "2024-02"
+  content: '<strong>FedCQA</strong> for federated knowledge graph queries is available as a <a class="news-venue" href="https://arxiv.org/abs/2402.14609">preprint</a>.'
+
+- date: "2023-12"
+  content: '<a class="news-venue" href="https://aclanthology.org/2023.findings-emnlp.304/">LatentLogic</a>, with <strong>HKUST</strong> and <strong>the University of Manchester</strong>, appeared in <strong>EMNLP 2023 Findings</strong>.'
+
+- date: "2023-10"
+  content: '<a class="news-venue" href="https://github.com/LiteSSLHub/DisCo">DisCo</a> for co-training distilled models was accepted to <a class="news-venue" href="https://dblp.uni-trier.de/rec/conf/emnlp/JiangMLLDYW23.html">EMNLP 2023</a>!'
+
+- date: "2023-10"
+  content: '<a class="news-venue" href="https://aclanthology.org/2023.findings-emnlp.328/">BiGAE</a> was accepted to <a class="news-venue" href="https://aclanthology.org/volumes/2023.findings-emnlp/">EMNLP 2023 Findings</a>!'
 
 - date: "2023"
-  content: "3 papers were accepted to EMNLP and EMNLP(findings). (CCF-B)"
+  content: '<strong>Neural-Hidden-CRF</strong> accepted to <a class="news-venue" href="https://dblp.uni-trier.de/rec/conf/kdd/Chen0ZXMC23.html">KDD 2023</a>!'
+  bestpaper_label: "RECOMMENDED AS A BEST PAPER CANDIDATE"
 
 - date: "2023"
-  content: 'Our LiteSSLHub streamlined lightweight PLM fine-tuning across three pillars-few labels, light models, and fast inference-through our research line: <a href="https://github.com/LiteSSLHub/DisCo">DisCo</a>, <a href="https://github.com/LiteSSLHub/PSNET">PSNET</a>, and <a href="https://github.com/LiteSSLHub/NanoNet">NanoNet</a>.' 
-  links:
-    - text: "Github"
-      url: "https://github.com/LiteSSLHub/LiteSSLHub"
+  content: '<strong>POINE<sup>2</sup></strong> for knowledge graph query reasoning was accepted to <a class="news-venue" href="https://dblp.uni-trier.de/rec/conf/ecai/LiuMLF023.html">ECAI 2023</a>!'
+
+- date: "2023"
+  content: '<a class="news-venue" href="https://github.com/LiteSSLHub/LiteSSLHub">LiteSSLHub</a> brings together <a class="news-venue" href="https://github.com/LiteSSLHub/DisCo">DisCo</a>, <a class="news-venue" href="https://github.com/LiteSSLHub/PSNET">PS-NET</a>, and <a class="news-venue" href="https://github.com/LiteSSLHub/NanoNet">NanoNet</a>.'
 
 - date: "2022"
-  content: "2 1st-author papers were accepted to IEEE ACM Trans. Audio Speech Lang. Process, TASLP. (CCF-B), (JCR-Q1)"
+  content: '<strong>MuchSUM</strong> for extractive summarization was accepted to <a class="news-venue" href="https://dblp.uni-trier.de/rec/conf/sigir/MaoZLJPLWW22.html">SIGIR 2022</a>!'
 
 - date: "2022"
-  content: "5 1st-author papers were accepted. (CCF-A 1 paper / CCF-B 4 papers)"
+  content: '<strong>HiGIL</strong> for fact checking was accepted to <a class="news-venue" href="https://dblp.uni-trier.de/rec/conf/icdm/MaoWYDPWLW22.html">ICDM 2022</a>!'
+
+- date: "2022"
+  content: '<strong>Noise-injected consistency training</strong> for summarization was accepted to <a class="news-venue" href="https://dblp.uni-trier.de/rec/conf/coling/WangMLJZL22.html">COLING 2022</a>!'
+
+- date: "2022"
+  content: 'Our <strong>timeline summarization</strong> paper was accepted to <a class="news-venue" href="https://dblp.uni-trier.de/rec/conf/icassp/MaoLWLHWW22.html">ICASSP 2022</a>!'
+
+- date: "2022"
+  content: 'First-author papers on <strong>review summarization</strong> and <strong>fact-summarization</strong> appeared in <a class="news-venue" href="https://dblp.uni-trier.de/db/journals/taslp/taslp30.html">TASLP</a>.'
+
+- date: "2022"
+  content: 'Our <strong>segment-selective Transformer</strong> for hashtag generation appeared in <a class="news-venue" href="https://dblp.uni-trier.de/rec/journals/kbs/MaoLLGHLW22.html">KBS</a>.'
 
 - date: "2019"
-  content: 'We focused on natural language summarization tasks and launched the OpenSUM open-source project, which later incorporated a series of our developed models, including <a href="https://github.com/OpenSUM/ChineseNewsSum">ChineseNewsSum</a>, <a href="https://github.com/OpenSUM/MultiSum">MultiSum</a>, <a href="https://github.com/OpenSUM/HashtagGen">HashtagGen</a>, <a href="https://github.com/OpenSUM/CPSUM">CPSUM</a>, <a href="https://github.com/OpenSUM/TLSum">TLSum</a>, <a href="https://github.com/OpenSUM/CNTLS">CNTLS</a>, and <a href="https://github.com/OpenSUM/BiGAE">BiGAE</a>.'
-  links:
-    - text: "Github"
-      url: "https://github.com/OpenSUM/OpenSUM"
+  content: 'Launched <a class="news-venue" href="https://github.com/OpenSUM/OpenSUM">OpenSUM</a> for natural language summarization.'
 
 - date: "2018"
-  content: 'Led the PhD student cohort within the BUAA ACT BIGDATA RING research group for three years.<a class="news-inline-logo-link" href="https://github.com/act-ring/" aria-label="RING GitHub"><img class="news-inline-logo" src="https://github.com/act-ring.png?size=240" alt="RING logo" loading="lazy" decoding="async"></a>'
+  content: 'Led the PhD student cohort within the <a href="https://scse.buaa.edu.cn/kxyj/ptjd.htm">BUAA ACT</a> BIGDATA RING research group for three years.<a class="news-inline-logo-link" href="https://github.com/act-ring/" aria-label="RING GitHub"><img class="news-inline-logo" src="https://github.com/act-ring.png?size=240" alt="RING logo" loading="lazy" decoding="async"></a>'
 

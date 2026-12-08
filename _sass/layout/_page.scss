@@ -3,6 +3,7 @@
    ========================================================================== */
 
 #main {
+  --text-link-color: #233e96;
   @include container;
   @include clearfix;
   margin-top: 2em;
@@ -71,16 +72,10 @@
       font-size: 0.85em;
     }
 
-    .section-block p,
-    .news-item,
-    .news-content {
+    .section-block p {
       line-height: 1.6;
       text-align: justify;
       text-justify: inter-word;
-    }
-
-    .news-body {
-      text-align: justify;
     }
   }
 
@@ -117,9 +112,41 @@
     margin: 1rem 0 0.75rem;
   }
 
+  .prospective-students {
+    --prospective-accent: #193660;
+    --prospective-background: #edf2fa;
+    margin: 1rem 0;
+    padding: 0.85em 1.25em;
+    border-left: 4px solid var(--prospective-accent);
+    border-radius: 0.55em;
+    background-color: var(--prospective-background);
+
+    p {
+      margin: 0;
+    }
+
+    .prospective-students__title {
+      margin-bottom: 0.35em;
+      color: var(--prospective-accent);
+      font-weight: 700;
+    }
+
+  }
+
   .news-section {
+    --news-highlight: #c52717;
+    --news-strong-color: #111;
     margin: 0.35em 0 1.35em;
     padding: 0 0 0.35em;
+  }
+
+  &.group-page,
+  &.professional-service {
+    scroll-margin-top: $masthead-height;
+  }
+
+  &.professional-service {
+    margin: 2rem 0 2.5rem;
   }
 
   .group-section {
@@ -213,7 +240,8 @@
   .news-item {
     display: list-item;
     margin: 0 0 0.52rem;
-    line-height: 1.5;
+    line-height: 1.55;
+    text-align: left;
     color: var(--global-text-color);
     font-size: 1em;
   }
@@ -222,43 +250,32 @@
     content: none;
   }
 
+  .news-new {
+    color: var(--news-highlight);
+    font-weight: 800;
+    margin-right: 0.25em;
+  }
+
+  .news-bestpaper {
+    color: var(--news-highlight);
+    font-size: 0.85em;
+    margin-left: 0.25em;
+  }
+
   .news-date {
-    display: inline;
-    text-align: left;
-    font-style: normal;
-    font-weight: 600;
-    color: var(--global-text-color);
-    margin-right: 0.35em;
-    white-space: nowrap;
+    margin-right: 0.4em;
+    font-weight: 700;
     font-variant-numeric: tabular-nums;
-    font-feature-settings: "tnum" 1;
-  }
-
-  .news-date::before {
-    content: "[";
-  }
-
-  .news-date::after {
-    content: "]";
-  }
-
-  .news-date em {
-    display: inline;
-    font-style: normal;
-  }
-
-  .news-body {
-    display: inline;
-    margin-left: 0;
-    min-width: 0;
+    white-space: nowrap;
   }
 
   .news-content {
     display: inline;
     color: var(--global-text-color);
 
-    a:not(.news-inline-logo-link) {
-      display: inline;
+    strong {
+      color: var(--news-strong-color);
+      font-weight: 700;
     }
 
     .news-inline-logo-link {
@@ -282,37 +299,6 @@
       object-fit: contain;
       image-rendering: auto;
     }
-  }
-
-  .news-links {
-    display: inline-flex;
-    flex-wrap: wrap;
-    gap: 0 0.46em;
-    margin-left: 0.36em;
-    vertical-align: baseline;
-  }
-
-  .news-venue-badge {
-    display: inline-block;
-    margin-right: 0.45em;
-    padding: 0.08em 0.5em 0.1em;
-    border-radius: 0.35em;
-    background: #6b7280;
-    color: #ffffff;
-    font-size: 0.88em;
-    font-weight: 700;
-    letter-spacing: 0.02em;
-    line-height: 1.3;
-    vertical-align: baseline;
-    white-space: nowrap;
-  }
-
-  .news-venue-badge--ccf-a {
-    background: #c0392b;
-  }
-
-  .news-venue-badge--ccf-b {
-    background: #1d4ed8;
   }
 
   /* paragraph indents */
@@ -374,22 +360,6 @@
     &:hover img,
     &:focus img {
       box-shadow: 0 0 10px rgba(#000, 0.25);
-    }
-  }
-
-  .news-link {
-    color: var(--section-accent-color, #7c3aed);
-    font-weight: 400;
-    text-decoration: none;
-    margin-left: 0;
-
-    &::after {
-      display: none;
-    }
-
-    &:hover,
-    &:focus {
-      text-decoration: underline;
     }
   }
 
@@ -709,15 +679,63 @@
   text-transform: uppercase;
 }
 
+.page__content .about-content a[href],
+.page__content .news-content a[href]:not(.news-inline-logo-link),
+.page__content.group-page .group-member a[href]:not(.group-member__scholar),
+.page__content.professional-service a[href],
+.archive--publications-compact .wordwrap a[href],
+.archive--publications-compact .pub-title a[href],
+.archive--publications-compact .pub-authors a[href] {
+  display: inline;
+  color: var(--text-link-color);
+  text-decoration: none;
+
+  // Override the site's normal-weight rule for links and nested emphasis.
+  &,
+  strong,
+  b {
+    font-weight: 700 !important;
+  }
+
+  &:visited,
+  &:hover,
+  &:focus {
+    color: var(--text-link-color);
+    text-decoration: none;
+  }
+
+  &::after {
+    display: none;
+  }
+
+  &:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+}
+
 /* Dark theme adjustments */
+html[data-theme="dark"] #main {
+  --text-link-color: #a9bdff;
+}
+
 html[data-theme="dark"] .page__content {
+  .prospective-students {
+    --prospective-accent: #b4ccf4;
+    --prospective-background: #202d41;
+  }
+
+  .news-section {
+    --news-highlight: #ff887a;
+    --news-strong-color: #eaeaea;
+  }
+
   h2,
   h3 {
     color: #eaeaea !important;
   }
   
   .news-item,
-  .news-date,
   .news-content {
     color: #eaeaea !important;
   }

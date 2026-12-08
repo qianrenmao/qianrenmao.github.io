@@ -1,0 +1,40 @@
+- name: AAAI
+  since: 2026
+  rank: CCF-A
+  role: Program Committee Member
+- name: WWW
+  since: 2026
+  rank: CCF-A
+  role: Program Committee Member
+- name: IJCAI
+  since: 2023
+  rank: CCF-B
+  role: Program Committee Member
+- name: ICML
+  since: 2023
+  rank: CCF-A
+  role: Program Committee Member
+- name: NeurIPS
+  since: 2026
+  rank: CCF-A
+  role: Conference Reviewer
+- name: CVPR
+  since: 2026
+  rank: CCF-A
+  role: Conference Reviewer
+- name: ICLR
+  since: 2025
+  rank: CCF-A
+  role: Conference Reviewer
+- name: NAACL
+  since: 2025
+  rank: CCF-B
+  role: ACL Rolling Review
+- name: ACL
+  since: 2024
+  rank: CCF-A
+  role: ACL Rolling Review
+- name: EMNLP
+  since: 2023
+  rank: CCF-B
+  role: ACL Rolling Review

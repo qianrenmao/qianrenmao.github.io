@@ -1,20 +1,13 @@
-<section class="section-block news-section">
+<section class="section-block news-section" id="news">
   <h1 class="page__title section-block__title">News</h1>
   
-  <ul class="news-list">
+  <ul class="news-list" role="list">
     {% for item in site.data.news %}
       <li class="news-item">
-        <span class="news-date"><em>{{ item.date }}</em></span>
-        <span class="news-body">
-          <span class="news-content">{{ item.content }}</span>
-          {% if item.links %}
-            <span class="news-links">
-              {% for link in item.links %}
-                <a href="{{ link.url }}" class="news-link">[{{ link.text }}]</a>
-              {% endfor %}
-            </span>
-          {% endif %}
-        </span>
+        <strong class="news-date">[{{ item.date | split: "-" | first }}]</strong>
+        <strong class="news-new">New!</strong>
+        <span class="news-content">{{ item.content }}</span>
+        {% if item.bestpaper_label %}<strong class="news-bestpaper">{{ item.bestpaper_label | escape }}</strong>{% endif %}
       </li>
     {% endfor %}
   </ul>

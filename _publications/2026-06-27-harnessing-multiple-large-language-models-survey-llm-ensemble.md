@@ -2,6 +2,8 @@
 title: "Harnessing Multiple Large Language Models: A Survey on LLM Ensemble"
 collection: publications
 category: conferences
+topics: [reasoning, mas]
+highlight_level: 2
 permalink: /publication/2026-06-27-harnessing-multiple-large-language-models-survey-llm-ensemble
 date: 2026-01-01
 venue: "IJCAI"
@@ -12,7 +14,7 @@ authors: "<em>Zhijun Chen</em>, Xiaodong Lu, Jingzheng Li, Pengpeng Chen, Zhuora
 bestpaper: false
 paperurl: "https://arxiv.org/abs/2512.23213"
 bibtexurl: "https://arxiv.org/bibtex/2512.23213"
-blogurl: "https://mp.weixin.qq.com/s/qqR5BW-TkHBaqPA5O-tWXw"
+blogurl: "https://mp.weixin.qq.com/s/yVWzHQmr_KyyOfY5k3ivOw"
 codeurl: "https://github.com/junchenzhi/Awesome-LLM-Ensemble"
 websiteurl: "https://junchenzhi.github.io/LLM-Ensemble/"
 videourl:

@@ -2,6 +2,7 @@
 title: "DisCo: Distilled Student Models Co-training for Semi-supervised Text Mining"
 collection: publications
 category: conferences
+topics: [distillation, nlp]
 permalink: /publication/disco
 date: 2022-08-12
 venue: "EMNLP"

@@ -1,0 +1,23 @@
+<section class="archive--publications-compact" id="publications">
+  <h1 class="page__title">Selected Publications</h1>
+
+  {% if site.author.googlescholar %}
+    <div class="wordwrap">You can also find my articles on <a href="{{ site.author.googlescholar }}">my Google Scholar profile</a>.</div>
+  {% endif %}
+
+  <div class="pub-filters" role="group" aria-label="Filter publications" hidden>
+    <button type="button" data-pub-filter="all" aria-pressed="true" aria-controls="publication-list">All</button>
+    <button type="button" data-pub-filter="highlights" aria-pressed="false" aria-controls="publication-list">Highlights</button>
+    {% for topic in site.data.publication_topics %}
+      <button type="button" data-pub-filter="{{ topic.id }}" aria-pressed="false" aria-controls="publication-list">{{ topic.label | escape }}</button>
+    {% endfor %}
+  </div>
+  <p class="visually-hidden" role="status" data-pub-filter-status></p>
+
+  <div class="pub-list" id="publication-list">
+    {% for post in site.publications reversed %}
+      {% include publication-card.html %}
+    {% endfor %}
+  </div>
+</section>
+<script defer src="{{ '/assets/js/publication-filters.js' | relative_url }}"></script>

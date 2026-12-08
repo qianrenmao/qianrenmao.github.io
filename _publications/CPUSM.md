@@ -2,6 +2,7 @@
 title: "Noise-injected Consistency Training and Entropy-constrained Pseudo Labels for Semi-supervised Learning"
 collection: publications
 category: conferences
+topics: [nlp]
 permalink: /publication/cpsumm
 date: 2022-08-12
 venue: "COLING"

@@ -1,0 +1,26 @@
+<section class="page__content professional-service" id="professional-service">
+  <h1 class="page__title section-block__title">Professional Service</h1>
+
+  <h2>Conferences</h2>
+
+  {% assign service_years = (2023..2026) | reverse %}
+  <ul class="conference-service-list">
+    {% for year in service_years %}
+      {% assign conferences = site.data.conference_service | where_exp: "conference", "conference.since <= year" %}
+      <li>
+        <strong>{{ year }}</strong> ·
+        {% for conference in conferences -%}
+          <span title="{{ conference.role | escape }} ({{ conference.rank | escape }})">{{ conference.name | escape }}</span>{% unless forloop.last %}, {% endunless %}
+        {%- endfor %}
+      </li>
+    {% endfor %}
+  </ul>
+
+  <h2>Journal Reviewer</h2>
+  <ul>
+    <li><strong>TASLP</strong> · <a href="https://publishers.issn.org/resource/ISSN/2329-9290">IEEE/ACM Transactions on Audio, Speech, and Language Processing</a></li>
+    <li><strong>TMLR</strong> · <a href="https://www.jmlr.org/tmlr/index.html">Transactions on Machine Learning Research</a></li>
+    <li><strong>TKDE</strong> · <a href="https://www.computer.org/csdl/journal/tk">IEEE Transactions on Knowledge and Data Engineering</a></li>
+    <li><strong>JNLP</strong> · <a href="https://www.sciencedirect.com/journal/natural-language-processing-journal">Natural Language Processing Journal</a></li>
+  </ul>
+</section>

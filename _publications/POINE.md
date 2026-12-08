@@ -2,6 +2,7 @@
 title: "POINE<sup>2</sup>: Pre-trained Open-ended Information Extraction Networks for Text Summarization"
 collection: publications
 category: conferences
+topics: [nlp]
 permalink: /publication/POINE
 date: 2026-01-01
 venue: "ECAI"

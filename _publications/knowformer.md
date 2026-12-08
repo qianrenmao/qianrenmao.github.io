@@ -2,6 +2,8 @@
 title: "KnowFormer: Revisiting Transformers for Knowledge Graph Reasoning"
 collection: publications
 category: conferences
+topics: [reasoning]
+highlight_level: 1
 permalink: /publication/knowformer
 date: 2026-01-01
 venue: "ICML"
