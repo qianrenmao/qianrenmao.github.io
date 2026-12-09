@@ -1,5 +1,7 @@
 - date: "2026"
   content: 'Follow our new WeChat account <strong>DataFlowAILab</strong> for AI paper explainers, open-source tools, and engineering notes.'
+  wechat_account: DataFlowAILab
+  wechat_qr: /images/dataflowailab-wechat-qr.png
 
 - date: "2026"
   content: '<a class="news-venue" href="https://github.com/LiteSSLHub/CARD">CARD</a> for cognition-aligned reasoning distillation was accepted to <strong>NeurIPS 2026</strong>!'
@@ -29,7 +31,10 @@
   content: 'Our <a class="news-venue" href="https://github.com/junchenzhi/Awesome-LLM-Ensemble">LLM ensemble survey</a> (<a class="news-venue" href="https://arxiv.org/abs/2502.18036">preprint</a>) was accepted to <a class="news-venue" href="https://ijcai.org/proceedings/2026/867">IJCAI 2026</a>!'
 
 - date: "2026-04"
-  content: '<a class="news-venue" href="https://aclanthology.org/2026.findings-acl.1856/">Enhancing Multilingual Reasoning via Steerable Model Merging</a> was accepted to <strong>ACL 2026 Findings</strong>!'
+  content: '<a class="news-venue" href="https://aclanthology.org/2026.findings-acl.1856/">Steerable Model Merging</a> was accepted to <strong>ACL 2026 Findings</strong>!'
+
+- date: "2026-03"
+  content: 'Our <a class="news-venue" href="https://ieeexplore.ieee.org/abstract/document/11739676">PPFL survey</a> with <a href="https://runhua.me/">Prof. Runhua Xu</a> (Beihang University) appeared in <a class="news-venue" href="https://cje.ejournal.org.cn/" title="Chinese Journal of Electronics">CJE</a>.'
 
 - date: "2026-02"
   content: '<a class="news-venue" href="https://github.com/LiteSSLHub/NanoNet">NanoNet</a> for label-scarce text mining is available as a <a class="news-venue" href="https://arxiv.org/abs/2602.06093">preprint</a>.'

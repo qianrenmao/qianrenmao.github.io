@@ -3,10 +3,32 @@
   
   <ul class="news-list" role="list">
     {% for item in site.data.news %}
+      {% assign wechat_qr = nil %}
+      {% if item.wechat_qr %}
+        {% assign wechat_qr = site.static_files | where: "path", item.wechat_qr | first %}
+      {% endif %}
       <li class="news-item">
         <strong class="news-date">[{{ item.date | split: "-" | first }}]</strong>
         <strong class="news-new">New!</strong>
-        <span class="news-content">{{ item.content }}</span>
+        {% if wechat_qr %}
+          {% assign wechat_panel = "news-wechat-" | append: forloop.index %}
+          {% assign wechat_qr_url = wechat_qr.path | relative_url %}
+          {% capture account_label %}<strong>{{ item.wechat_account | escape }}</strong>{% endcapture %}
+          {%- capture account_with_qr -%}
+            <span class="news-wechat-account">{{ account_label }}<button class="news-wechat-trigger" type="button" popovertarget="{{ wechat_panel }}" aria-label="Show WeChat QR code for {{ item.wechat_account | escape }}">
+              <img class="news-wechat-thumb" src="{{ wechat_qr_url }}" alt="" width="24" height="24">
+              <img class="news-wechat-preview" src="{{ wechat_qr_url }}" alt="" width="276" height="276">
+            </button></span>
+          {%- endcapture -%}
+          <span class="news-content">{{ item.content | replace_first: account_label, account_with_qr }}</span>
+          <div class="news-wechat-panel" id="{{ wechat_panel }}" popover>
+            <p>Scan with WeChat to follow {{ item.wechat_account | escape }}.</p>
+            <img src="{{ wechat_qr_url }}" alt="WeChat QR code for {{ item.wechat_account | escape }}" width="276" height="276">
+            <button type="button" popovertarget="{{ wechat_panel }}" popovertargetaction="hide">Close</button>
+          </div>
+        {% else %}
+          <span class="news-content">{{ item.content }}</span>
+        {% endif %}
         {% if item.bestpaper_label %}<strong class="news-bestpaper">{{ item.bestpaper_label | escape }}</strong>{% endif %}
       </li>
     {% endfor %}
